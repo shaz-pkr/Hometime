@@ -1,5 +1,5 @@
 body {
-    background-color: antiquewhite;
+    background-color: rgba(215, 215, 250, 0.514);
     color: darkgreen;
 }
 
@@ -9,5 +9,10 @@ footer{
 }
 
 h2 {
-    color: darkmagenta;
+    color: rgba(139, 0, 19, 0.726);
+}
+
+li {
+    color: rgba(13, 0, 128, 0.63);
+
 }
