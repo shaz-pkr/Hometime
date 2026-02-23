@@ -2,3 +2,8 @@ body {
     background-color: antiquewhite;
     color: darkgreen;
 }
+
+footer{
+    font-size: small;
+    color: gray; 
+}
